@@ -1,0 +1,12 @@
+{
+  "name": "hybridstoretest",
+  "version": "1.0.0",
+  "description": "Mini framework híbrido inspirado en Jasmine",
+  "main": "index.js",
+"scripts": {
+    "start": "node index.js",
+    "test": "node index.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
